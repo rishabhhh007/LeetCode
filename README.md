@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1903-largest-odd-number-in-string](https://github.com/rishabhhh007/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rishabhhh007/LeetCode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rishabhhh007/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rishabhhh007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rishabhhh007/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/rishabhhh007/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rishabhhh007/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rishabhhh007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rishabhhh007/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rishabhhh007/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/rishabhhh007/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
 |  |
