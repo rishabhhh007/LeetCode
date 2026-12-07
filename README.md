@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0061-rotate-list](https://github.com/rishabhhh007/LeetCode/tree/master/0061-rotate-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rishabhhh007/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rishabhhh007/LeetCode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [2074-reverse-nodes-in-even-length-groups](https://github.com/rishabhhh007/LeetCode/tree/master/2074-reverse-nodes-in-even-length-groups) |
 ## Database
 |  |
 | ------- |
