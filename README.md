@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rishabhhh007/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2256-minimum-average-difference](https://github.com/rishabhhh007/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/rishabhhh007/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/rishabhhh007/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rishabhhh007/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/rishabhhh007/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rishabhhh007/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -491,8 +492,10 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rishabhhh007/LeetCode/tree/master/0319-bulb-switcher) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/rishabhhh007/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rishabhhh007/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/rishabhhh007/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 <!---LeetCode Topics End-->
