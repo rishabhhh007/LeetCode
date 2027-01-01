@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0162-find-peak-element](https://github.com/rishabhhh007/LeetCode/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/rishabhhh007/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/rishabhhh007/LeetCode/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/rishabhhh007/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/rishabhhh007/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rishabhhh007/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -513,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rishabhhh007/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/rishabhhh007/LeetCode/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/rishabhhh007/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rishabhhh007/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
