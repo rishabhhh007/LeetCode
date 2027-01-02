@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0853-car-fleet](https://github.com/rishabhhh007/LeetCode/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/rishabhhh007/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rishabhhh007/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1710-maximum-units-on-a-truck](https://github.com/rishabhhh007/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/rishabhhh007/LeetCode/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rishabhhh007/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rishabhhh007/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0881-boats-to-save-people](https://github.com/rishabhhh007/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rishabhhh007/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rishabhhh007/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1710-maximum-units-on-a-truck](https://github.com/rishabhhh007/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1903-largest-odd-number-in-string](https://github.com/rishabhhh007/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rishabhhh007/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rishabhhh007/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rishabhhh007/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rishabhhh007/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/rishabhhh007/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1710-maximum-units-on-a-truck](https://github.com/rishabhhh007/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishabhhh007/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rishabhhh007/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rishabhhh007/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
